@@ -1,0 +1,14 @@
+C:\Users\User\Source\Repos\elebele\elebele\bin\Debug\net10.0\elebele.exe
+C:\Users\User\Source\Repos\elebele\elebele\bin\Debug\net10.0\elebele.deps.json
+C:\Users\User\Source\Repos\elebele\elebele\bin\Debug\net10.0\elebele.runtimeconfig.json
+C:\Users\User\Source\Repos\elebele\elebele\bin\Debug\net10.0\elebele.dll
+C:\Users\User\Source\Repos\elebele\elebele\bin\Debug\net10.0\elebele.pdb
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\elebele.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\elebele.AssemblyInfoInputs.cache
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\elebele.AssemblyInfo.cs
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\elebele.csproj.CoreCompileInputs.cache
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\elebele.dll
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\refint\elebele.dll
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\elebele.pdb
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\elebele.genruntimeconfig.cache
+C:\Users\User\Source\Repos\elebele\elebele\obj\Debug\net10.0\ref\elebele.dll
